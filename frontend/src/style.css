@@ -1,0 +1,658 @@
+
+/* ==============================
+   SWIFTPARCEL - MAIN THEME
+================================ */
+
+:root {
+  --navy: #243653;
+  --navy-light: #526987;
+  --rose: #B97983;
+  --light-rose: #D9AEB2;
+  --soft-pink: #F1DFDA;
+  --cream: #FFF8F5;
+  --white: #FFFFFF;
+  --text: #263449;
+  --muted: #788397;
+  --border: #E8D8D5;
+  --success: #27845B;
+  --danger: #B94B55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px 6%;
+  background: var(--navy);
+  border-bottom: 4px solid var(--rose);
+}
+
+nav strong {
+  color: var(--white);
+  font-size: 23px;
+  margin-right: auto;
+  letter-spacing: 0.5px;
+}
+
+nav a {
+  color: #E8EAF0;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--light-rose);
+}
+
+nav button {
+  border: none;
+  background: var(--rose);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+nav button:hover {
+  background: #A76570;
+}
+
+/* ==============================
+   PAGE LAYOUT
+================================ */
+
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 25px;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 20px;
+}
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.page-heading h1 {
+  color: var(--navy);
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.eyebrow {
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.page-subtitle {
+  color: var(--muted);
+  margin: 5px 0;
+  line-height: 1.6;
+}
+
+.heading-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--soft-pink);
+  color: var(--rose);
+}
+
+/* ==============================
+   COMMON CARDS
+================================ */
+
+.content-card,
+.card,
+.parcel-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(36, 54, 83, 0.05);
+}
+
+.content-card h2 {
+  color: var(--navy);
+  margin-top: 0;
+}
+
+.form-description {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ==============================
+   INPUTS AND FORMS
+================================ */
+
+form {
+  display: grid;
+  gap: 18px;
+}
+
+.booking-form {
+  width: 100%;
+  max-width: none;
+}
+
+.form-label {
+  display: grid;
+  gap: 9px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-label span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #FFFCFA;
+  color: var(--text);
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(185, 121, 131, 0.12);
+}
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.primary-btn {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 9px;
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.primary-btn:hover {
+  background: var(--navy-light);
+  transform: translateY(-1px);
+}
+
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  border: 1px solid #E7BFC1;
+  background: #FFF3F2;
+  color: var(--danger);
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-weight: 600;
+}
+
+.cancel-btn:hover {
+  background: #FBE3E2;
+}
+
+/* ==============================
+   BOOKING PAGE
+================================ */
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.estimate-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  background: var(--soft-pink);
+  border-radius: 10px;
+  gap: 15px;
+}
+
+.estimate-box p {
+  margin: 0 0 5px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.estimate-box small {
+  color: var(--muted);
+}
+
+.estimate-box h2 {
+  color: var(--rose);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.booking-info {
+  background: var(--navy);
+  color: var(--white);
+  padding: 30px;
+  border-radius: 15px;
+  line-height: 1.7;
+}
+
+.booking-info h2,
+.booking-info h3 {
+  color: var(--white);
+}
+
+.booking-info p {
+  color: #D8DFEA;
+  font-size: 14px;
+}
+
+.info-icon {
+  color: var(--light-rose);
+}
+
+.info-divider {
+  height: 1px;
+  background: #526987;
+  margin: 22px 0;
+}
+
+/* ==============================
+   LOGIN PAGE
+================================ */
+
+.login-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 470px;
+  background: var(--white);
+  padding: 38px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 40px rgba(36, 54, 83, 0.09);
+}
+
+.login-brand {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.brand-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--soft-pink);
+  color: var(--rose);
+  border-radius: 18px;
+}
+
+.login-brand h2 {
+  color: var(--navy);
+  margin: 5px;
+}
+
+.login-brand p,
+.login-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.login-heading {
+  margin-bottom: 25px;
+}
+
+.login-heading h1 {
+  color: var(--navy);
+  font-size: 27px;
+  margin: 10px 0;
+}
+
+.login-form {
+  max-width: none;
+}
+
+.login-switch {
+  text-align: center;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.login-switch button {
+  border: none;
+  background: none;
+  color: var(--rose);
+  font-weight: 700;
+  margin-left: 5px;
+}
+
+.login-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+/* ==============================
+   PARCEL LIST
+================================ */
+
+.parcel-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.parcel-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.filter-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--rose);
+}
+
+.filter-control select {
+  min-width: 180px;
+}
+
+.parcel-grid,
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.parcel-wrapper {
+  min-width: 0;
+}
+
+.parcel-card {
+  height: 100%;
+}
+
+.parcel-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.parcel-icon {
+  width: 42px;
+  height: 42px;
+  background: var(--soft-pink);
+  color: var(--rose);
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parcel-tracking {
+  min-width: 0;
+  flex: 1;
+}
+
+.tracking-label {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.parcel-tracking h3 {
+  color: var(--navy);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+.status-pill,
+.pill {
+  display: inline-block;
+  color: white;
+  border-radius: 30px;
+  padding: 6px 11px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.parcel-card-details {
+  display: grid;
+  gap: 13px;
+}
+
+.parcel-detail {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.parcel-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  margin-top: 20px;
+  padding-top: 17px;
+}
+
+.service-label {
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.express-tag,
+.tag {
+  display: inline-block;
+  margin-left: 7px;
+  background: var(--soft-pink);
+  color: var(--rose);
+  border-radius: 5px;
+  padding: 4px 7px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* ==============================
+   AGENT DASHBOARD
+================================ */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: var(--white);
+  padding: 23px;
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  color: var(--rose);
+}
+
+.stat-card h3 {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.stat-card p {
+  color: var(--navy);
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+/* ==============================
+   MESSAGES AND EMPTY STATES
+================================ */
+
+.status-message {
+  padding: 12px 15px;
+  background: #FFF0EF;
+  color: var(--danger);
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.loading-message {
+  color: var(--navy-light);
+  text-align: center;
+  padding: 25px;
+}
+
+.empty-state {
+  text-align: center;
+  background: var(--white);
+  border: 1px dashed var(--light-rose);
+  border-radius: 15px;
+  padding: 45px 20px;
+  color: var(--rose);
+}
+
+.empty-state h2 {
+  color: var(--navy);
+}
+
+.empty-state p {
+  color: var(--muted);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 750px) {
+  nav {
+    gap: 14px;
+    padding: 16px 20px;
+  }
+
+  nav strong {
+    width: 100%;
+  }
+
+  main {
+    padding: 20px 15px;
+  }
+
+  .page-container {
+    padding: 25px 12px;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-heading h1 {
+    font-size: 26px;
+  }
+
+  .login-card {
+    padding: 25px 20px;
+  }
+
+  .parcel-toolbar {
+    align-items: stretch;
+  }
+}
